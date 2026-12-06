@@ -3,19 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Michel Zarpelon — Engenheiro de Software</title>
-<meta name="description" content="Michel Zarpelon, engenheiro de software sênior no Itaú Unibanco. Especialista em Java, Kotlin, Spring, arquitetura hexagonal, cloud (AWS) e integrações. Experiência, certificações e projetos open source.">
+<title>Michel Zarpelon — Tech Lead | Engenheiro de Software</title>
+<meta name="description" content="Michel Zarpelon, Tech Lead no Itaú Unibanco. Especialista em Java, Kotlin, Spring, arquitetura hexagonal, cloud (AWS) e integrações. Experiência, certificações e projetos open source.">
 <link rel="canonical" href="https://michelzarpelon.com.br/">
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:url" content="https://michelzarpelon.com.br/">
-<meta property="og:title" content="Michel Zarpelon — Engenheiro de Software">
-<meta property="og:description" content="Engenheiro de software sênior no Itaú Unibanco. Java, Kotlin, Spring, arquitetura hexagonal, cloud (AWS) e integrações. Experiência, certificações e projetos open source.">
+<meta property="og:title" content="Michel Zarpelon — Tech Lead | Engenheiro de Software">
+<meta property="og:description" content="Tech Lead no Itaú Unibanco. Java, Kotlin, Spring, arquitetura hexagonal, cloud (AWS) e integrações. Experiência, certificações e projetos open source.">
 
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Michel Zarpelon — Engenheiro de Software">
-<meta name="twitter:description" content="Engenheiro de software sênior no Itaú Unibanco. Java, Kotlin, Spring, arquitetura hexagonal, cloud (AWS) e integrações. Experiência, certificações e projetos open source.">
+<meta name="twitter:title" content="Michel Zarpelon — Tech Lead | Engenheiro de Software">
+<meta name="twitter:description" content="Tech Lead no Itaú Unibanco. Java, Kotlin, Spring, arquitetura hexagonal, cloud (AWS) e integrações. Experiência, certificações e projetos open source.">
 
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2312110F'/%3E%3Ctext x='16' y='22' font-family='JetBrains Mono, monospace' font-size='14' font-weight='700' fill='%23C98A3B' text-anchor='middle'%3EMZ%3C/text%3E%3C/svg%3E">
 
@@ -25,7 +25,7 @@
   "@type": "Person",
   "name": "Michel Zarpelon",
   "url": "https://michelzarpelon.com.br/",
-  "jobTitle": "Engenheiro de Software Sênior",
+  "jobTitle": "Tech Lead",
   "worksFor": {
     "@type": "Organization",
     "name": "Itaú Unibanco"
@@ -368,6 +368,39 @@
     background:var(--accent);
     box-shadow:0 0 0 3px rgba(201,138,59,0.18);
   }
+  .role-progression{
+    border-left:1px solid var(--line);
+    margin:12px 0 0 4px;
+    padding-left:20px;
+  }
+  .role-progression-item{
+    position:relative;
+    padding-bottom:24px;
+  }
+  .role-progression-item:last-child{ padding-bottom:0; }
+  .role-progression-item::before{
+    content:"";
+    position:absolute;
+    left:-25px;
+    top:3px;
+    width:9px; height:9px;
+    border-radius:50%;
+    background:var(--bg);
+    border:2px solid var(--accent);
+  }
+  .role-progression-item.current::before{
+    background:var(--accent);
+    box-shadow:0 0 0 3px rgba(201,138,59,0.18);
+  }
+  .role-transition{
+    display:inline-block;
+    font-family:'JetBrains Mono', monospace;
+    font-size:0.68rem;
+    color:var(--accent);
+    border:1px solid var(--line);
+    padding:3px 7px;
+    margin-top:7px;
+  }
   .tl-period{
     font-family:'JetBrains Mono', monospace;
     font-size:0.75rem;
@@ -637,7 +670,7 @@
   </div>
 
   <p class="bio">
-    Engenheiro de software sênior no <strong>Itaú Unibanco</strong>, atuando no GT IA
+    Tech Lead no <strong>Itaú Unibanco</strong>, atuando no GT IA
     (Grupo de Trabalho de Inteligência Artificial) — para levar IA generativa e LLMs em
     fluxo de desenvolvimento, da produtividade em código a soluções sob medida. Tenho
     pós-graduação em Machine Learning e MLOps, Arquitetura de Soluções, certificações
@@ -677,7 +710,7 @@
   <div class="itau-highlight">
     <div class="itau-highlight-label">★ Itaú Unibanco — a maior empresa em que já atuei</div>
     <div class="stats-grid">
-      <div class="stat-tile"><span class="stat-number">4</span><span class="stat-label">anos como Engenheiro de Software Sênior</span></div>
+      <div class="stat-tile"><span class="stat-number">4</span><span class="stat-label">anos como Senior Software Engineer (2022–2026)</span></div>
       <div class="stat-tile"><span class="stat-number">9</span><span class="stat-label">certificações internas concluídas</span></div>
       <div class="stat-tile"><span class="stat-number">1</span><span class="stat-label">Prêmio PRAD de Alta Performance (2026)</span></div>
       <div class="stat-tile"><span class="stat-number">70M</span><span class="stat-label">clientes do Itaú com acesso ao Itaú Shop</span></div>
@@ -735,11 +768,20 @@
 
   <div class="section-label">~/experiência</div>
   <div class="timeline">
-    <div class="timeline-item current">
-      <div class="tl-period">set 2022 — atual</div>
-      <div class="tl-role">Senior Software Engineer</div>
+    <div class="timeline-item current company-group">
       <div class="tl-company">Itaú Unibanco · São Paulo, Brasil</div>
-      <p class="tl-desc">Atuo como API Owner e iPaaS Owner em time responsável por criar e manter ferramentas de suporte ao atendimento do Itaú Shop, garantindo soluções ágeis, escaláveis e confiáveis. Em 2026 fui reconhecido pelo Programa de Reconhecimento de Alta Performance (PRAD), prêmio concedido a profissionais que demonstram excelência técnica, colaboração e impacto relevante nos resultados do negócio. No time, adotamos uma abordagem colaborativa para resolver problemas: análise conjunta e discussões abertas para encontrar a melhor solução, com foco em excelência de resultados independentemente da tecnologia usada, valorizando ideias diversas e uma cultura de melhoria contínua. Trabalho no projeto Itaú Shop com tecnologias como Spring, Micronaut, Kotlin, Java, Python e Arquitetura Hexagonal, seguindo práticas ágeis com Scrum. Também atuo com ferramentas de nuvem e observabilidade, como AWS (com Terraform para todos os recursos), Kubernetes, Jenkins, Splunk, Grafana e DataDog. Minha experiência em bancos de dados inclui DML, DDL, DTL e DQL em bancos relacionais como PostgreSQL e Aurora, e não relacionais como Redis e DynamoDB. Para potencializar o desenvolvimento, usamos ferramentas de IA como GitHub Copilot, StackSpot AI e Devin — integrando IA generativa ao dia a dia de codificação, revisão e produtividade do time. Realizamos integrações via APIs, plataformas low-code como Digibee, além de desenvolver soluções internas sob medida para entregas rápidas, eficientes e seguras, com Apache Kafka como principal ferramenta de mensageria. Também lidero cerimônias ágeis essenciais, como retrospectivas, dailies e refinamentos, garantindo alinhamento e entrega contínua do time.</p>
+      <div class="role-progression">
+        <div class="role-progression-item current">
+          <div class="tl-period">out 2026 — atual</div>
+          <div class="tl-role">Tech Lead</div>
+          <span class="role-transition">promoção interna</span>
+          <p class="tl-desc">Atuo como API Owner e iPaaS Owner em time responsável por criar e manter ferramentas de suporte ao atendimento do Itaú Shop, garantindo soluções ágeis, escaláveis e confiáveis. Em 2026 fui reconhecido pelo Programa de Reconhecimento de Alta Performance (PRAD), prêmio concedido a profissionais que demonstram excelência técnica, colaboração e impacto relevante nos resultados do negócio. No time, adotamos uma abordagem colaborativa para resolver problemas: análise conjunta e discussões abertas para encontrar a melhor solução, com foco em excelência de resultados independentemente da tecnologia usada, valorizando ideias diversas e uma cultura de melhoria contínua. Trabalho no projeto Itaú Shop com tecnologias como Spring, Micronaut, Kotlin, Java, Python e Arquitetura Hexagonal, seguindo práticas ágeis com Scrum. Também atuo com ferramentas de nuvem e observabilidade, como AWS (com Terraform para todos os recursos), Kubernetes, Jenkins, Splunk, Grafana e DataDog. Minha experiência em bancos de dados inclui DML, DDL, DTL e DQL em bancos relacionais como PostgreSQL e Aurora, e não relacionais como Redis e DynamoDB. Para potencializar o desenvolvimento, usamos ferramentas de IA como GitHub Copilot, StackSpot AI e Devin — integrando IA generativa ao dia a dia de codificação, revisão e produtividade do time. Realizamos integrações via APIs, plataformas low-code como Digibee, além de desenvolver soluções internas sob medida para entregas rápidas, eficientes e seguras, com Apache Kafka como principal ferramenta de mensageria. Também lidero cerimônias ágeis essenciais, como retrospectivas, dailies e refinamentos, garantindo alinhamento e entrega contínua do time.</p>
+        </div>
+        <div class="role-progression-item">
+          <div class="tl-period">set 2022 — set 2026</div>
+          <div class="tl-role">Senior Software Engineer</div>
+        </div>
+      </div>
     </div>
     <div class="timeline-item">
       <div class="tl-period">jul 2022 — set 2022</div>
